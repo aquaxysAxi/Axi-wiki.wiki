@@ -1,5 +1,3 @@
-# VS Code Copilot로 LEARN101 웹사이트 만들기
-
 이 문서는 VS Code와 GitHub Copilot을 이용하여 React 기반 온라인 클래스 플랫폼 **LEARN101**을 만든 과정을 정리한 기록입니다.
 
 완성된 소스 코드는 다음 저장소에서 확인할 수 있습니다.
