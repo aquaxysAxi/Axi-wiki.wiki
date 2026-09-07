@@ -10,4 +10,4 @@
 
 ### 프로젝트 제작 기록
 
-- [VS Code Copilot로 LEARN101 웹사이트 만들기](https://github.com/aquaxysAxi/Axi-wiki/wiki/VS-Code-Copilot%EB%A1%9C-LEARN101-%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%A7%8C%EB%93%A4%EA%B8%B0-(Node.js---Vite))
+- [VS Code Copilot로 LEARN101 웹사이트 만들기](https://github.com/aquaxysAxi/Axi-wiki/wiki/LEARN101-%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%A7%8C%EB%93%A4%EA%B8%B0-(copilot))
